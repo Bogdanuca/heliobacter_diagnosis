@@ -1,0 +1,9 @@
+.venv/
+*png
+*~*.xlsx
+*.db
+*.pyc
+wandb/
+B22*/
+!*example_image.png
+*config.py
